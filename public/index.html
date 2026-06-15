@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="page-wrapper">
+    <div class="calc-card" id="calc-card">
+
+      <div class="display-area" id="display-area">
+        <div class="mem-row">
+          <span class="mem-badge" id="mem-badge">M</span>
+          <span class="history-count" id="history-count"></span>
+        </div>
+
+        <div class="expr-line" id="expr-line">&nbsp;</div>
+        <div class="main-line" id="main-line">0</div>
+      </div>
+
+      <div class="theme-bar">
+        <span class="theme-label">Theme</span>
+
+        <button type="button" class="theme-btn active" data-theme="purple">
+          Purple
+        </button>
+
+        <button type="button" class="theme-btn" data-theme="teal">
+          Teal
+        </button>
+
+        <button type="button" class="theme-btn" data-theme="coral">
+          Coral
+        </button>
+
+        <button type="button" class="theme-btn" data-theme="dark">
+          Dark
+        </button>
+      </div>
+
+      <div class="keypad" id="keypad">
+        <button type="button" class="key fn" data-action="clear">
+          AC
+        </button>
+
+        <button type="button" class="key fn" data-action="sign">
+          +/−
+        </button>
+
+        <button type="button" class="key fn" data-action="pct">
+          %
+        </button>
+
+        <button
+          type="button"
+          class="key op"
+          data-action="op"
+          data-val="/"
+          aria-label="Divide">
+          ÷
+        </button>
+
+        <button type="button" class="key num" data-action="num" data-val="7">7</button>
+        <button type="button" class="key num" data-action="num" data-val="8">8</button>
+        <button type="button" class="key num" data-action="num" data-val="9">9</button>
+
+        <button
+          type="button"
+          class="key op"
+          data-action="op"
+          data-val="*"
+          aria-label="Multiply">
+          ×
+        </button>
+
+        <button type="button" class="key num" data-action="num" data-val="4">4</button>
+        <button type="button" class="key num" data-action="num" data-val="5">5</button>
+        <button type="button" class="key num" data-action="num" data-val="6">6</button>
+
+        <button
+          type="button"
+          class="key op"
+          data-action="op"
+          data-val="-"
+          aria-label="Subtract">
+          −
+        </button>
+
+        <button type="button" class="key num" data-action="num" data-val="1">1</button>
+        <button type="button" class="key num" data-action="num" data-val="2">2</button>
+        <button type="button" class="key num" data-action="num" data-val="3">3</button>
+
+        <button
+          type="button"
+          class="key op"
+          data-action="op"
+          data-val="+"
+          aria-label="Add">
+          +
+        </button>
+
+        <button
+          type="button"
+          class="key num zero"
+          data-action="num"
+          data-val="0">
+          0
+        </button>
+
+        <button
+          type="button"
+          class="key num"
+          data-action="dot">
+          .
+        </button>
+
+        <button
+          type="button"
+          class="key eq"
+          data-action="equals"
+          aria-label="Equals">
+          =
+        </button>
+      </div>
+
+      <div class="mem-bar">
+        <button
+          type="button"
+          class="mem-key"
+          data-action="mc"
+          title="Memory Clear">
+          MC
+        </button>
+
+        <button
+          type="button"
+          class="mem-key"
+          data-action="mr"
+          title="Memory Recall">
+          MR
+        </button>
+
+        <button
+          type="button"
+          class="mem-key"
+          data-action="ms"
+          title="Memory Store">
+          MS
+        </button>
+
+        <button
+          type="button"
+          class="mem-key"
+          data-action="mpl"
+          title="Memory Add">
+          M+
+        </button>
+
+        <button
+          type="button"
+          class="mem-key"
+          data-action="mmi"
+          title="Memory Subtract">
+          M−
+        </button>
+      </div>
+
+      <div class="kb-hint">
+        ⌨ Keyboard · Backspace to delete · Esc to clear
+      </div>
+    </div>
+
+    <div class="history-panel">
+      <div class="history-header">
+        <span class="history-title">
+          History
+        </span>
+
+        <button
+          type="button"
+          class="clear-hist-btn"
+          id="clear-hist-btn">
+          Clear all
+        </button>
+      </div>
+
+      <div class="history-list" id="history-list">
+        <div
+          class="empty-hist"
+          id="empty-hist">
+          No calculations yet
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="calculator.js"></script>
+</body>
+</html>
